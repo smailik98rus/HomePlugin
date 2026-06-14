@@ -1,0 +1,90 @@
+name: SetHomesJSL
+version: 1.4.0
+main: ru.plugin.sethome.SetHomePlugin
+api-version: 1.20
+description: Simple and lightweight home plugin
+author: SMAIL
+
+commands:
+  sethome:
+    description: Set a home point
+    usage: /sethome [name]
+    permission: sethomesjsl.use
+
+  home:
+    description: Teleport to a home point
+    usage: /home [name]
+    permission: sethomesjsl.use
+
+  delhome:
+    description: Delete a home point
+    usage: /delhome [name]
+    permission: sethomesjsl.use
+
+  homes:
+    description: List all homes
+    usage: /homes
+    aliases: [homelist]
+    permission: sethomesjsl.use
+
+  renamehome:
+    description: Rename a home point
+    usage: /renamehome <old> <new>
+    permission: sethomesjsl.use
+
+  homescoord:
+    description: List all homes with coordinates
+    usage: /homescoord
+    permission: sethomesjsl.use
+
+  lasthome:
+    description: Teleport to your last visited home
+    usage: /lasthome
+    permission: sethomesjsl.use
+
+  setmainhome:
+    description: Set a home as your main home
+    usage: /setmainhome <name>
+    permission: sethomesjsl.use
+
+  homedesc:
+    description: Set a description for a home
+    usage: /homedesc <name> <description>
+    permission: sethomesjsl.use
+
+  adminhomes:
+    description: List homes of a player
+    usage: /adminhomes <player>
+    permission: sethomesjsl.admin
+
+  adminhome:
+    description: Teleport to a player's home
+    usage: /adminhome <player> <home>
+    permission: sethomesjsl.admin
+
+  admindelhome:
+    description: Delete a player's home
+    usage: /admindelhome <player> <home|*>
+    permission: sethomesjsl.admin
+
+  adminsethouse:
+    description: Set a home for a player at your location
+    usage: /adminsethouse <player> <home>
+    permission: sethomesjsl.admin
+
+permissions:
+  sethomesjsl.use:
+    description: Basic plugin usage
+    default: true
+
+  sethomesjsl.nocooldown:
+    description: Teleport and set homes without cooldown
+    default: false
+
+  sethomesjsl.limit.unlimited:
+    description: Unlimited homes
+    default: op
+
+  sethomesjsl.admin:
+    description: Access to all admin commands
+    default: op

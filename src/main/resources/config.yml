@@ -1,0 +1,46 @@
+# ========================
+# SetHomesJSL Plugin Config
+# ========================
+
+# Language (available: en, ru)
+language: en
+
+# Teleportation cooldown (seconds)
+cooldown: 3
+
+# Cooldown between setting homes (seconds)
+sethome-cooldown: 2
+
+# Default home limit without permissions
+default-limit: 3
+
+# Check if home location is safe before teleporting
+safe-teleport: true
+
+# Sound and particle effects
+effects:
+  # Play sound on teleport (true/false)
+  sound-enabled: true
+  # Play particles on teleport (true/false)
+  particles-enabled: true
+
+# Per-world home system
+# If false, all homes share one limit (default-limit)
+# If true, each world type has its own limit
+per-world-homes: false
+
+world-limits:
+  # Overworld homes limit
+  overworld: 3
+  # Nether homes limit
+  nether: 2
+  # End homes limit
+  end: 1
+
+# Worlds where teleportation is blocked
+# List world names exactly as they appear in server files
+blocked-worlds: []
+# Example:
+# blocked-worlds:
+#   - world_nether
+#   - world_the_end
